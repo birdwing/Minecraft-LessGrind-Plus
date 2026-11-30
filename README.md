@@ -14,7 +14,7 @@ A vanilla+ mod pack aimed at improving basic game play mechanics that reduce unn
 All the mods, data packs and resource packs will be listed in the below categories explaining their purpose for being included.
 You can find information for [Previous Versions](https://github.com/birdwing/Minecraft-LessGrind-Plus/blob/main/PreviousVersions.md) at the github page.
 
-# Current Version 2.0.4+26.1.2
+# Current Version 2.0.5+26.2
 ## Reduce _Needless_ Grind
 ### Gameplay Changes
 - [Wind Boost Enchantment](https://modrinth.com/datapack/wind_boost_enchant)
@@ -52,7 +52,7 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   Makes the food related HUD show you more information such as your saturation level, and how much hunger a piece of food will fill up.
 - [Better Spawner Control](https://modrinth.com/mod/better-spawner-control)  
   Is there enough light to keep this mob spawner turned off? Well, guess no more! Places 5 torches on the spawner, four sides and the top, will disable the spawner. No more guess work so you can make your mob farms in peace.
-- [Harvest With Ease](https://modrinth.com/mod/harvest-with-ease)  
+- [Actually Harvest](https://modrinth.com/mod/actually-harvest)  
   Farming is difficult. First you have to break the crop.. then replant. What if there was a tool to make this easier? Your hoe is now upgraded! Right clicking a crop with a hoe will now harvest and replant the crop for you!  
   <details><summary>More Info</summary>The better your hoe the faster you can farm!<br />
     <ul>
@@ -96,7 +96,7 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 ### Crafting and Smelting Changes
 - [Better Crafts: Dispenser](https://modrinth.com/datapack/better-crafts-dispenser)
   Crafting Dispensers is annoying because of the bow, and .. dang I just made another stack of droppers. Well now! Put the dropper in the crafting grid with a bow, and you got a brand new dispenser!
-- [Make a Dye Out Of It](https://modrinth.com/datapack/make-a-dye-out-of-it)
+- [Dyes Reimagined](https://modrinth.com/datapack/dyes-reimagined)
   Why are different colored dye's so hard to get in minecraft? Well now mising colors works the same (or close enough) to the real world!
   Not only can you now make *Glow Ink Sacs* by combining Inc sacs with something glowy, you can now combine different dyes together, along with new sources of dye around the world!
   Full list of the recipe changes can be found on the [Make a Dye Out Of It Wiki Page](https://syhmac.pl/wiki/make-a-dye-out-of-it-madooi/#section-4-2)
@@ -193,7 +193,7 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 ## Adventure!
 - [True Ending - Ender Dragon Overhaul](https://modrinth.com/datapack/true-ending)  
   The Ender Dragon just got stronger! New attacks, more health and end crystals guarded by phantoms! Now this is a fight... wait.. is that **Boss Music**!
-- [Incendium](https://modrinth.com/datapack/incendium)  
+- [Incendium Legacy](https://modrinth.com/datapack/incendium)  
   The nether update enhanced! With new biomes, structures, items, and mobs including a new boss!  
   <details><summary>More Info</summary>
     <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Biomes" target="_blank">8 New Biomes</a><br />
@@ -232,7 +232,7 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   Who needs to strip mine when there are already mineshafts to explore! More than 50 different rooms across different variants of mineshafts to discover. With mobs to fight and loot to obtain.
 - [Hopo Better Ruined Portals](https://modrinth.com/datapack/hopo-better-ruined-portals)  
   Piglins didn't just build portals! Find other ruins and structures left behind by when they invaded the overworld in the past.
-- [Dungeons+](https://modrinth.com/datapack/dungeons+)  
+- [DeCubed Dungeons (Formerly Dungeons+)](https://modrinth.com/datapack/decubed-dungeons)  
   Makes minecrafts default dungeons feel less boring! Also adds new dungeons to explore... and turn into farms.
 - [Moog's End Structures](https://modrinth.com/mod/mes-moogs-end-structures)  
   More structures to discover while exploring the end! Some of them bring additional challenges to overcome.
@@ -340,7 +340,7 @@ Vanilla Tweaks: https://vanillatweaks.net/
 - [CompatDatapacks](https://modrinth.com/mod/compatdatapacks)
 - [Balm](https://modrinth.com/mod/balm)
 - [Puzzles Lib](https://modrinth.com/mod/puzzles-lib)
-- [PheumonoCore](https://modrinth.com/mod/pneumono_core)
+- [PneumonoCore](https://modrinth.com/mod/pneumono_core)
 - [YetAnotherConfigLib (Yacle)](https://modrinth.com/mod/yacl)
 - [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port)
 - [Fzzy Config](https://modrinth.com/mod/fzzy-config)
@@ -352,7 +352,6 @@ Vanilla Tweaks: https://vanillatweaks.net/
 - [Simple Datapacks](https://modrinth.com/mod/simple-datapacks)  
   Automatically adds and activates datapacks in any new world created!
 - [Moog's Structure Lib](https://modrinth.com/mod/moogs-structure-lib)
-- [Cobweb](https://modrinth.com/mod/cobweb)
 - [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin)
 - [Sparse Structures](https://modrinth.com/mod/sparsestructures)
   Makes sure that all the structures generated in the world, because we have added so many of them, do not spawn too close to each other.
