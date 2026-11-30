@@ -1,5 +1,6 @@
 ## Previous Versions
 <details><summary>2.0.5+26.2</summary>
+  
 ## Reduce _Needless_ Grind
 ### Gameplay Changes
 - [Wind Boost Enchantment](https://modrinth.com/datapack/wind_boost_enchant)
