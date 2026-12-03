@@ -250,12 +250,14 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 - [MVS - Moog's Voyager Structures](https://modrinth.com/mod/moogs-voyager-structures)
   Ever feel like minecraft is empty? well not anymore! Explor 130+ vanilla style structures scattered throughout your world! Including dungeons and enemies to fight! This plus 6 additional addons means you will always have something to explore!
   <details><summary>Additional Moog's Structures Addons</summary>
-    <li><a href="https://modrinth.com/mod/mes-moogs-end-structures" target-"_blank">MES - Moog's End Structures</a></li>
-    <li><a href="https://modrinth.com/mod/mmr-moogs-mineshafts-reimagined" target-"_blank">MMR - Moog's Mineshafts Reimagined</a></li>
-    <li><a href="https://modrinth.com/mod/mmv-moogs-missing-villages" target-"_blank">MMV - Moog's Missing Villages</a></li>
-    <li><a href="https://modrinth.com/mod/mns-moogs-nether-structures" target-"_blank">MNS - Moog's Nether Structures</a></li>
-    <li><a href="https://modrinth.com/mod/mos-moogs-ocean-structures" target-"_blank">MOS - Moog's Ocean Structures</a></li>
-    <li><a href="https://modrinth.com/mod/mtr-moogs-temples-reimagined" target-"_blank">MTR - Moog's Temples Reimagined</a></li>
+    <ul>
+      <li><a href="https://modrinth.com/mod/mes-moogs-end-structures" target-"_blank">MES - Moog's End Structures</a></li>
+      <li><a href="https://modrinth.com/mod/mmr-moogs-mineshafts-reimagined" target-"_blank">MMR - Moog's Mineshafts Reimagined</a></li>
+      <li><a href="https://modrinth.com/mod/mmv-moogs-missing-villages" target-"_blank">MMV - Moog's Missing Villages</a></li>
+      <li><a href="https://modrinth.com/mod/mns-moogs-nether-structures" target-"_blank">MNS - Moog's Nether Structures</a></li>
+      <li><a href="https://modrinth.com/mod/mos-moogs-ocean-structures" target-"_blank">MOS - Moog's Ocean Structures</a></li>
+      <li><a href="https://modrinth.com/mod/mtr-moogs-temples-reimagined" target-"_blank">MTR - Moog's Temples Reimagined</a></li>
+    </ul>
   </details>
 - [Trek](https://modrinth.com/datapack/trek)  
   Adds over 150 custom structures to discover and explore! From simple campires to floating water islands and mansions, you will always have something new to discover.
