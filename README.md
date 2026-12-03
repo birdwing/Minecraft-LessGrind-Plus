@@ -112,7 +112,7 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   Nobody has time to stand around right clicking dirt with water bottles. Just fill a cauldron with water, and drop the dirt (in item form) into the cauldron. Now you have mud.
   - **Block/Item Washing**
   Have something that's dyed a color, and you need it back to what it was pre-dyed? Just throw it in the cauldron!
-- [Shulker Squared]([https://modrinth.com/datapack/double-shulker-shell-drops](https://modrinth.com/datapack/shulkersquared))
+- [Shulker Squared](https://modrinth.com/datapack/shulkersquared)  
   Shulkers have two shells... now they always drop both.
 - [Dragon Drops Elytra](https://modrinth.com/mod/dragon-drops-elytra)
   Just like it sounds.
