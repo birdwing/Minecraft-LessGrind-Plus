@@ -54,7 +54,7 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 - [Quick Right-Click](https://modrinth.com/mod/quick-right-click)  
   Place, use, break. Place, use... break. Place... use.. break. Tired of having to Place, use then break things out of your inventory? Well, now you can right click into the air with your crafting bench to use it! No placing necessary!
   <details><summary>More Blocks!</summary>This also words with:<br /><ul><li>Beds</li><li>Cartography Tables</li><li>Crafting Tables</li><li>Ender Chests</li><li>Grindstones</li><li>Shulker Boxes</li><li>Smithing Tables</li><li>Stonecutters</li></ul></details>
-- [Universal Graves]([https://modrinth.com/mod/pneumono_gravestones](https://modrinth.com/mod/universal-graves))  
+- [Universal Graves](https://modrinth.com/mod/universal-graves)  
   Dying sucks, losing your items sucks worse and "keep inventory" is cheating. The solution, graves! Now when you fail to survive, a grave will spawn to keep your items safe for you to find them.
 - [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat)  
   Communicate with each other _right from inside minecraft_! Location based voice communication is now possible.  
