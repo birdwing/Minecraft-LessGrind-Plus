@@ -125,8 +125,6 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 - [Silent Mobs/Minecarts](https://modrinth.com/datapack/silent-mobs)
   Captured Mobs too loud? Now if you use a nametag to name them "silent" they will stop making noise!
 ### Crafting and Smelting Changes
-- [Better Crafts: Dispenser](https://modrinth.com/datapack/better-crafts-dispenser)
-  Crafting Dispensers is annoying because of the bow, and .. dang I just made another stack of droppers. Well now! Put the dropper in the crafting grid with a bow, and you got a brand new dispenser!
 - [Dyes Reimagined](https://modrinth.com/datapack/dyes-reimagined)
   Why are different colored dye's so hard to get in minecraft? Well now mising colors works the same (or close enough) to the real world!
   Not only can you now make *Glow Ink Sacs* by combining Inc sacs with something glowy, you can now combine different dyes together, along with new sources of dye around the world!
@@ -155,7 +153,8 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
     </ul>
   </details>
 - [Vanilla Tweaks](https://vanillatweaks.net/)
-  - **Dropper to Dispenser**: Crafing Dispensers is annoying because of the box. Now you can place a dropper in the middle of the crafting grid, with the bow recipe around it, to create dispensers.
+  - **Craftable Blackstone**: Blackstone is pretty, but hard to get.. the nether is so hot... Well Basalt is farmable... charcoal is farmable. HEY if we put these together.. we get blackstone!
+  - **Dropper to Dispenser**: Crafting Dispensers is annoying because of the bow, and .. dang I just made another stack of droppers. Well now! Put the dropper in the crafting grid with a bow, and you got a brand new dispenser!
   - **Straight to Shapeless**: Craft items such as bread, paper and shulkerboxes in your 2x2 crafging grid.
   - **Unpackable Nether Wart**: Now Nether War Blocks can be "unpacked" back into Nether Wart.
 
@@ -201,14 +200,14 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
     <li>Hardhat - A snazzy hat that increases the player's reach by 2 and protects them from falling blocks and anvils!</li>
     <li>Void Bucket - A bucket that destroys any liquid put inside of it!</li>
     <li>Grass Starter - Can turn dirt into grass and vice versa!</li>
-    </ul><br /><a href="https://github.com/maybejake/Jakes-Build-Tools/wiki" target="_blank">Visit the Wiki</a> for more information.<br /><b>Note:</b>Hammer, and Mob Bag are disabled on multiplayer.
+    </ul><br /><a href="https://github.com/maybejake/Jakes-Build-Tools/wiki" target="_blank">Visit the Wiki</a> for more information.<br />
   </details>
 - [Tree Axes By Juix](https://modrinth.com/datapack/tree-axes-by-juix)  
   Hate cutting down trees? Well, craft an axe with _blocks_ instead of _ingots_ to get an axe powerful enough to cut down the entire tree at once!
 - [Hammers by Juix](https://modrinth.com/datapack/hammers-by-juix)  
   Digging tunnels, it's important but time consumming. Let these hammers help! Make a "pickaxe" with blocks instead of ingots, and now you can crush blocks in a 3x3 area. Who needs a tunnel bore, when you can be the tunnel bore!
 - [Trading Post](https://modrinth.com/mod/trading-post)  
-  We all enslav... I mean employ... villagers. Walking around to each one to train takes up valuable time. Now with the Trading Post you can trade with all nearby villagers from one spot!  
+  We all enslav... I mean employ... villagers. Walking around to each one to trade takes up valuable time. Now with the Trading Post you can trade with all nearby villagers from one spot!  
   <details><summary>More Info</summary>Villagers must be within 24 blocks <i>horizontally</i> and 16 blocks <i>vertically</i> in order for their trades to show up in the trading post. When you trade with them, the XP from the trade will appear at the trading post.</details>
 - [Teleporters](https://modrinth.com/datapack/teleporters-by-juix)  
   Ender pearl statis chambers are easy to build, however choosing which one to activate requires complicated redstone. Teleporters remove that grind.
@@ -238,9 +237,9 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 - [Structory](https://modrinth.com/datapack/structory)  
   A pack that adds structures through the world, some of which have a focus on storytelling!  
   Also includes is the addon [Structory Towers](https://modrinth.com/datapack/structory-towers).
-- [Luki's Grand Capitals](https://modrinth.com/datapack/lukis-grand-capitals)  
+- [Grand Capitals](https://modrinth.com/datapack/grand-capitals)  
   Makes default minecraft villages and related structures more appealing!
-- [Luki's Crazy Chambers](https://modrinth.com/datapack/lukis-crazy-chambers)  
+- [Crazy Chambers](https://modrinth.com/datapack/crazy-chambers)  
   Minecraft's trial chambers are amazing! This adds even more fun and trial to them! Watch out for the lava.
 - [AdoraBuild: Structures](https://modrinth.com/mod/adorabuild-structures)  
   Add's over 100 new biome specific structures to discover, and some new advancements!
@@ -248,8 +247,16 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   Piglins didn't just build portals! Find other ruins and structures left behind by when they invaded the overworld in the past.
 - [DeCubed Dungeons (Formerly Dungeons+)](https://modrinth.com/datapack/decubed-dungeons)  
   Makes minecrafts default dungeons feel less boring! Also adds new dungeons to explore... and turn into farms.
-- [Moog's End Structures](https://modrinth.com/mod/mes-moogs-end-structures)  
-  More structures to discover while exploring the end! Some of them bring additional challenges to overcome.
+- [MVS - Moog's Voyager Structures](https://modrinth.com/mod/moogs-voyager-structures)
+  Ever feel like minecraft is empty? well not anymore! Explor 130+ vanilla style structures scattered throughout your world! Including dungeons and enemies to fight! This plus 6 additional addons means you will always have something to explore!
+  <details><summary>Additional Moog's Structures Addons</summary>
+    <li><a href="https://modrinth.com/mod/mes-moogs-end-structures" target-"_blank">MES - Moog's End Structures</a></li>
+    <li><a href="https://modrinth.com/mod/mmr-moogs-mineshafts-reimagined" target-"_blank">MMR - Moog's Mineshafts Reimagined</a></li>
+    <li><a href="https://modrinth.com/mod/mmv-moogs-missing-villages" target-"_blank">MMV - Moog's Missing Villages</a></li>
+    <li><a href="https://modrinth.com/mod/mns-moogs-nether-structures" target-"_blank">MNS - Moog's Nether Structures</a></li>
+    <li><a href="https://modrinth.com/mod/mos-moogs-ocean-structures" target-"_blank">MOS - Moog's Ocean Structures</a></li>
+    <li><a href="https://modrinth.com/mod/mtr-moogs-temples-reimagined" target-"_blank">MTR - Moog's Temples Reimagined</a></li>
+  </details>
 - [Trek](https://modrinth.com/datapack/trek)  
   Adds over 150 custom structures to discover and explore! From simple campires to floating water islands and mansions, you will always have something new to discover.
 - [Explorify](https://modrinth.com/datapack/explorify/gallery)  
@@ -264,8 +271,6 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 ### Terrain and Rendering Changes
 - [Geophilic](https://modrinth.com/datapack/geophilic)  
   Couldn't decide if this went here or under adventure. It's a mod that modifies the vanilla terrain in subtle ways to give it more character while staying true to minecrafts roots.
-- [Unnamed Desert](https://modrinth.com/datapack/unnamed-desert)  
-  Adds 8 structure types / 35 total variants to the desert and badlands biomes to enhance the feel of vanilla world generation. Again, could have also gone under adventure.
 - [Distant Horizons](https://modrinth.com/mod/distanthorizons)  
   Creates and stores LOD's which are lower detailed terrain chunks. This allows the minecraft world to be visible *much* farther away, without turning your PC into a space heater!
   <details><summary>More Info</summary>Terrain that is farther away will have lower detail than terrain close up. While you some things will be hard to make out, the general <i>feel</i> of the terrain is there making the world feel much bigger and allowing you to tell what biomes they are. This allows you to see way off in the distance without having to fully load all the minecraft chunks. Terrain is also cached on your computer so that you can see further than the server render distance.</details>
