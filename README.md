@@ -54,14 +54,14 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 - [Quick Right-Click](https://modrinth.com/mod/quick-right-click)  
   Place, use, break. Place, use... break. Place... use.. break. Tired of having to Place, use then break things out of your inventory? Well, now you can right click into the air with your crafting bench to use it! No placing necessary!
   <details><summary>More Blocks!</summary>This also words with:<br /><ul><li>Beds</li><li>Cartography Tables</li><li>Crafting Tables</li><li>Ender Chests</li><li>Grindstones</li><li>Shulker Boxes</li><li>Smithing Tables</li><li>Stonecutters</li></ul></details>
-- [Gravestones](https://modrinth.com/mod/pneumono_gravestones)  
-  Dying sucks, losing your items sucks worse and "keep inventory" is cheating. The solution, graves! Now when you fail to survive, a grave will spawn to keep your items safe for you to find them. You can also craft decorative ones for your pet graveyard.
+- [Universal Graves]([https://modrinth.com/mod/pneumono_gravestones](https://modrinth.com/mod/universal-graves))  
+  Dying sucks, losing your items sucks worse and "keep inventory" is cheating. The solution, graves! Now when you fail to survive, a grave will spawn to keep your items safe for you to find them.
 - [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat)  
   Communicate with each other _right from inside minecraft_! Location based voice communication is now possible.  
   <details><summary>More Info & Keybinds</summary>Press the <kbd>V</kbd> to configure Voice chat. You can setup <i>push to talk</i> or <i>voice detection</i> and also configure the volumes for individual players.<br />Press the <kbd>X</kbd> key to Mute/Unmute.<br />Press the <kbd>G</kbd> to create and join groups. Groups allows you to communicate without needing to be in range of each other.</details>
-- [Zoomify](https://modrinth.com/mod/zoomify)  
+- [OK Zoomer](https://modrinth.com/mod/ok-zoomer)  
   Yep... lets you see things further away with the <kbd>C</kbd> key. Get it "c"...
-- [LambDynamicLights - Dynamic Lights](https://modrinth.com/mod/lambdynamiclights)  
+- [Server Dynamic Lights](https://modrinth.com/mod/server-dynamic-lights)  
   Do we really _always_ need to place down torches to see, and waste coal? Not with this mod! Just hold a torch or other _glowy items_ in your hand!
 - [Fortunate Ancient Debris](https://modrinth.com/datapack/fortunate-ancient-debris)  
   What's the point in a fortune pickaxe if it doesn't work when gathering netherite? Well... now it does.  
@@ -69,9 +69,8 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
     Ancient Debris now drops netherite scrap, how much it drops is affected by the fortune enchantment. You can still get the Ancient Debri's block with silk touch.  
     **For Balance:** Because fortune now works, it will take 5 netherite scrap to make one ingot of netherite instead of 4, and you do not get XP from mining Ancient Debris.
   </details>
-- [Trade Cycling](https://modrinth.com/mod/trade-cycling)  
-  Everyone rolls villagers to get the trades that they want. Placing, breaking and re-placing their workstations is a hassle. Now there is a button that does it for you!  
-  <details><summary>More Info</summary>When you trade with a villager <i>that nobody has traded with before</i> there is now a button that rolls their trades. This is so you don't have to keep placing and breaking workstation blocks. Once you trade with the villager, the button goes away.</details>
+- [Villager Trade Reroll](https://modrinth.com/plugin/easylibrariantrade)  
+  Everyone rolls villagers to get the trades that they want. Placing, breaking and re-placing their workstations is a hassle. Now just... tell them what you want. Place a sign on their workbench, write what you are looking for and right click... The villagers have learned to read! Now they will trade what you put on the sign!.. Plus whatever else they decie.
 - [Scaffolding Drops Nearby](https://modrinth.com/mod/scaffolding-drops-nearby)  
   Do you hate that when you break scaffolding you have to run around and pick it all up? Well now, when you break it all the blocks will drop right where you are! No more running around playing "find the scaffolding".
 - [Boat Item View](https://modrinth.com/mod/boat-item-view)  
@@ -113,7 +112,7 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   Nobody has time to stand around right clicking dirt with water bottles. Just fill a cauldron with water, and drop the dirt (in item form) into the cauldron. Now you have mud.
   - **Block/Item Washing**
   Have something that's dyed a color, and you need it back to what it was pre-dyed? Just throw it in the cauldron!
-- [Double Shulker Shell Drops](https://modrinth.com/datapack/double-shulker-shell-drops)
+- [Shulker Squared]([https://modrinth.com/datapack/double-shulker-shell-drops](https://modrinth.com/datapack/shulkersquared))
   Shulkers have two shells... now they always drop both.
 - [Dragon Drops Elytra](https://modrinth.com/mod/dragon-drops-elytra)
   Just like it sounds.
@@ -179,9 +178,9 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   <details><summary>More Info</summary>This also works to replace tools/weapons when they break, potions when you throw them and food when you eat. Now you can keep just the important things in your hotbar.</details>
 
 ### Now.. Where is that again?
-- [JourneyMap](https://modrinth.com/plugin/journeymap)
-  See what the world looks like around you, see where you died, find your dog and locate players.  
-  <details><summary>More Info</summary>There will be a circular minimap in the upper left hand corner to help you navigate! You can turn this on or off by pressing the <kbd>Z</kbd> key on your keyboard. Pressing the <kbd>M</kbd> key on the keyboard opens up the world map, allowing you to pan around and zoom in and out.<br />By default the map will only show the location of death points, waypoints, players and mobs that are <i>tameable</i> like dogs... so you can remember where you sat them down.</details>
+- [Diorama](https://modrinth.com/mod/diorama-map)
+  See what the world looks like around you, see where you died, find your dog and locate players. **Even draw/sketch directly on your map!** Plan your builds from a beautiful overhead view!  
+  <details><summary>More Info</summary>There will be a circular minimap in the upper left hand corner to help you navigate! You can turn this on or off by pressing the <kbd>Z</kbd> key on your keyboard. Pressing the <kbd>M</kbd> key on the keyboard opens up the world map, allowing you to pan around and zoom in and out see the location of deaths, last used bed, waypoints, players and mobs.</details>
 - [Locator Heads](https://modrinth.com/mod/locator-heads)  
   The player locator bar is great... except that you can't tell whose dot belongs to who. Well... Now we put their heads on the bar! It's not morbid it's useful!
 
@@ -245,10 +244,6 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   Minecraft's trial chambers are amazing! This adds even more fun and trial to them! Watch out for the lava.
 - [AdoraBuild: Structures](https://modrinth.com/mod/adorabuild-structures)  
   Add's over 100 new biome specific structures to discover, and some new advancements!
-- [Hopo Better Underwater Ruins](https://modrinth.com/datapack/hopo-better-underwater-ruins)  
-  Makes exploring the oceon fun! New underwater ruins to discover including underwater cities and fossils! More chances for archeology.
-- [Hopo Better Mineshaft](https://modrinth.com/datapack/hopo-better-mineshaft)  
-  Who needs to strip mine when there are already mineshafts to explore! More than 50 different rooms across different variants of mineshafts to discover. With mobs to fight and loot to obtain.
 - [Hopo Better Ruined Portals](https://modrinth.com/datapack/hopo-better-ruined-portals)  
   Piglins didn't just build portals! Find other ruins and structures left behind by when they invaded the overworld in the past.
 - [DeCubed Dungeons (Formerly Dungeons+)](https://modrinth.com/datapack/decubed-dungeons)  
@@ -261,8 +256,8 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   A small collection of vanilla like structures to discover all throughout your minecraft world.
 
 ## Because It's Pretty
-- [Scholar](https://modrinth.com/mod/scholar)  
-  Books are now easier to write in, and format! Text can now be **bold** or _italic_. Books themselves can be dyed different colors!
+- [Scribble](https://modrinth.com/mod/scribble)  
+  Books are now easier to write in, and format! Text can now be **bold** or _italic_ whatever you imagine!.. if there's a button for it.
 - [Armor Statues](https://modrinth.com/mod/armor-statues)  
   Armor stands are now posable, can have arms and even be made invisible! Now this is decorating.  
   <details><summary>More Info</summary>Shift right click an armor stand with an empty hand to open the interface. Now you can adjust the armorstand however you want! Pre-built poses also make it easy to quickly do things like, place an item on the ground or show off your cool sword that you got exploring the nether!</details>
