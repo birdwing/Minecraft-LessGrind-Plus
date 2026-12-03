@@ -353,12 +353,8 @@ Vanilla Tweaks: https://vanillatweaks.net/
 - [Collective](https://modrinth.com/mod/collective)
 - [JamLib](https://modrinth.com/mod/jamlib)
 - [Text Placeholder API](https://modrinth.com/mod/placeholder-api)
-- [Architectury API](https://modrinth.com/mod/architectury-api)
-- [CompatDatapacks](https://modrinth.com/mod/compatdatapacks)
 - [Balm](https://modrinth.com/mod/balm)
 - [Puzzles Lib](https://modrinth.com/mod/puzzles-lib)
-- [PneumonoCore](https://modrinth.com/mod/pneumono_core)
-- [YetAnotherConfigLib (Yacle)](https://modrinth.com/mod/yacl)
 - [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port)
 - [Fzzy Config](https://modrinth.com/mod/fzzy-config)
 - [Mod Menu](https://modrinth.com/mod/modmenu)  
@@ -370,5 +366,5 @@ Vanilla Tweaks: https://vanillatweaks.net/
   Automatically adds and activates datapacks in any new world created!
 - [Moog's Structure Lib](https://modrinth.com/mod/moogs-structure-lib)
 - [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin)
-- [Sparse Structures](https://modrinth.com/mod/sparsestructures)
-  Makes sure that all the structures generated in the world, because we have added so many of them, do not spawn too close to each other.
+- [Areed's CoreLib](https://modrinth.com/mod/areed-corelib)
+- [Polymer](https://modrinth.com/mod/polymer)
