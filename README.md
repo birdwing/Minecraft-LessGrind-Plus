@@ -11,10 +11,42 @@ A vanilla+ mod pack aimed at improving basic game play mechanics that reduce unn
 2. Extra adventure. Addition structures, biomes, dimensions and resource packs that add to the experience.
 3. Keep that classic Minecraft feel. We know its modded, but this _could_ be in the base game.
 
+> [!CAUTION]
+> # Breaking Changes Updating to Version 3+ (Minecraft 26.3 versions or higher)
+> **Various mods have been removed from or replaced in the pack for various reasons that are explained in greater detail in the release notes.**
+> If you are running a world in Minecraft 26.2 or lower and are upgrading this could cause issues ranging from: loss of certain items to world corruption.
+> **Please read this section carefully to know your options and BACKUP YOUR WORLD BEFORE TRYING!**
+
+## Upgrading from an older world
+### Mods Removed that will break things!
+- [Incendium Legacy](https://modrinth.com/datapack/incendium) & [Sparkles: Stardust Labs Resourcepack](https://modrinth.com/resourcepack/sparkles)
+  This will completely break your nether. Without the mod you will not be able to go into your nether without completely resetting it. All special items/tools/weapons will revert to their vanilla counterpart. You have 3 options:
+    1. Add the mod back to your pack manually! It still works in 26.3.
+    2. Reset your nether. Steps on how to do this after removing a terrain modifying datapack can be found on google. **Backup your world first!**
+    3. Start a new world. Sometimes a fresh start is fun!
+- [Storage Sacks](https://modrinth.com/mod/storagesacks)
+  This will not break your world, but **it will result in a loss to any items you currently have stored inside of Storage Sacks**. All the sacks will vanish out of chests and inventories along with all the items inside them.
+  **Empty all storage sacks before upgrading**.
+
+### Mods Removed that just cause loss of functionality or visual appearance and can be easily readded.
+- [ItemSwapper](https://modrinth.com/plugin/itemswapper)
+  Loss of functionality of easily swapping blocks and items.
+- [Scholar](https://modrinth.com/mod/scholar) was replaced by [Scribble](https://modrinth.com/mod/scribble)
+  Both mods allow for easily formatting the content inside of minecraft written books!
+    - *None of your existing books should be lost!* Their content remains the same the only thing that changes if they will all revert to looking like vanilla written books.
+    - If you want, you can remove Scribble and put Scholar back in.
+
+### Mods Replaced with similar alternatives but can cause some issues.
+- [Gravestones](https://modrinth.com/mod/pneumono_gravestones)
+  Replaced with [Universal Graves](https://modrinth.com/mod/universal-graves) which can be made to work on Bedrock through geyser, *just a hint as to what may be coming in the future!*
+    - The Gravestones mod had the ability to create custom/decorative gravestones, these will disappear from your world. You may want to remake them with vanilla blocks before updating.
+- [JourneyMap](https://modrinth.com/plugin/journeymap)
+  Replaced with [Diorama](https://modrinth.com/mod/diorama-map?g=26.3&l=fabric).
+    - You may want to export your waypoints so that they can be re-created. Diorama allows importing waypoints from Xaeros minimap, and there is a tool to convert JourneyMap waypoints into Xaeros waypoints if you would like a more automated process. [JMWaypointsToXaero](https://github.com/rfresh2/JMWaypointsToXaero). **Use at your own risk**.
+
+# Current Version 3.0.0+26.3
 All the mods, data packs and resource packs will be listed in the below categories explaining their purpose for being included.
 You can find information for [Previous Versions](https://github.com/birdwing/Minecraft-LessGrind-Plus/blob/main/PreviousVersions.md) at the github page.
-
-# Current Version 2.0.5+26.2
 ## Reduce _Needless_ Grind
 ### Gameplay Changes
 - [Wind Boost Enchantment](https://modrinth.com/datapack/wind_boost_enchant)
@@ -132,8 +164,6 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 - [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)  
   Inventory management is a pain. This at least makes it a little more bearable. Using your scrollwheel while hovering over items, will now move them into and out of open inventories!
   <details><summary>More Info</summary><b>Better Right Mouse Button</b>: Now if you are holding a stack of items, while the right mouse button is held down, if you drag over a slot multiple times, an item will be put there multiple times. Helps with putting recipes in crafting benches.<br /><b>Better Left Mouse Button</b>: Now if you left click an item, and continue holding down left click while you drag your mouse across the inventory. Items of the same type will be picked up and added to the stack you picked up. If you hold down shift while dragging, items of the same type will be "shift clicked". Easily pickup and move items. If you hold down left mouse button without picking up and item, and hold down shift, every item you "drag over" will be "shift clicked".</details>
-- [ItemSwapper](https://modrinth.com/plugin/itemswapper)  
-  Doing a lot of building, with a lot of different blocks? Wish you could easily swap tools/weapons without having to open your inventory? Well now you can! Hold down the <kbd>R</kbd> key to open an interface that allow you to swith the block/tool/weapon in your hand from another in your inventory. With intuitive groups, stone blocks will show other stone like blocks in your inventory. Tools with show tools, etc.
 - [Bundles Beyond](https://modrinth.com/mod/bundles-beyond)  
   Bundles are very useful! However, only being able to see the first 12 items in them... that isn't. Now you can see **everything** in the bundle. You're welcome.
 - [Peek](https://modrinth.com/mod/peek)  
@@ -156,8 +186,6 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   The player locator bar is great... except that you can't tell whose dot belongs to who. Well... Now we put their heads on the bar! It's not morbid it's useful!
 
 ### New Useful Items
-- [Storage Sacks](https://modrinth.com/mod/storagesacks)
-  Vanilla-style bundle upgrades! Storage Sacks adds a collection of bundle upgrades that can hold more items, but are filtered to a specific resource type.
 - [Jake's Build Tools](https://modrinth.com/datapack/jakes-build-tools)  
   Useful tools for building and exploration!  
   <details><summary>More Info</summary>
@@ -193,15 +221,6 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 ## Adventure!
 - [True Ending - Ender Dragon Overhaul](https://modrinth.com/datapack/true-ending)  
   The Ender Dragon just got stronger! New attacks, more health and end crystals guarded by phantoms! Now this is a fight... wait.. is that **Boss Music**!
-- [Incendium Legacy](https://modrinth.com/datapack/incendium)  
-  The nether update enhanced! With new biomes, structures, items, and mobs including a new boss!  
-  <details><summary>More Info</summary>
-    <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Biomes" target="_blank">8 New Biomes</a><br />
-    <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Structures target="_blank">9 Themes Structures</a><br />
-    <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Custom_items" target="_blank">31 Custom Items</a><br />
-    <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Mobs" target="_blank">34 Custom Mobs, Including 1 Boss</a><br />
-    <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Advancements" target="_blank">39 New Advancements to try and earn!</a>
-  </details>
 - [Dungeons And Taverns](https://modrinth.com/datapack/dungeons-and-taverns)  
   A mod that adds a bunch of vanilla like structures around the world to discover, as well as 17 new enchantments found in structures that can be located by trading with Librarian villagers found throughout the world!
   <details><summary>Additional Dungeons and Taverns Addon Mods</summary>
@@ -300,8 +319,6 @@ These packs are included so that tools, weapons and items added by mods or datap
     <li><a href="https://modrinth.com/datapack/teleporters-by-juix" target="_blank">Teleporters By Juix</a></li>
     <li><a href="https://modrinth.com/datapack/hammers-by-juix" target="_blank">Hammers by Juix</a></li>
   </ul></details>
-- [Sparkles: Stardust Labs Resourcepack](https://modrinth.com/resourcepack/sparkles)  
-  This is the resourcepack for the [Incendium](https://modrinth.com/datapack/incendium) mod.
 
 ## Make Minecraft go Vroom (Performance Mods)
 - [Sodium](https://modrinth.com/mod/sodium)  
