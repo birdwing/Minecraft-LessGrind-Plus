@@ -11,10 +11,42 @@ A vanilla+ mod pack aimed at improving basic game play mechanics that reduce unn
 2. Extra adventure. Addition structures, biomes, dimensions and resource packs that add to the experience.
 3. Keep that classic Minecraft feel. We know its modded, but this _could_ be in the base game.
 
+> [!CAUTION]
+> # Breaking Changes Updating to Version 3+ (Minecraft 26.3 versions or higher)
+> **Various mods have been removed from or replaced in the pack for various reasons that are explained in greater detail in the release notes.**
+> If you are running a world in Minecraft 26.2 or lower and are upgrading this could cause issues ranging from: loss of certain items to world corruption.
+> **Please read this section carefully to know your options and BACKUP YOUR WORLD BEFORE TRYING!**
+
+## Upgrading from an older world
+### Mods Removed that will break things!
+- [Incendium Legacy](https://modrinth.com/datapack/incendium) & [Sparkles: Stardust Labs Resourcepack](https://modrinth.com/resourcepack/sparkles)
+  This will completely break your nether. Without the mod you will not be able to go into your nether without completely resetting it. All special items/tools/weapons will revert to their vanilla counterpart. You have 3 options:
+    1. Add the mod back to your pack manually! It still works in 26.3.
+    2. Reset your nether. Steps on how to do this after removing a terrain modifying datapack can be found on google. **Backup your world first!**
+    3. Start a new world. Sometimes a fresh start is fun!
+- [Storage Sacks](https://modrinth.com/mod/storagesacks)
+  This will not break your world, but **it will result in a loss to any items you currently have stored inside of Storage Sacks**. All the sacks will vanish out of chests and inventories along with all the items inside them.
+  **Empty all storage sacks before upgrading**.
+
+### Mods Removed that just cause loss of functionality or visual appearance and can be easily readded.
+- [ItemSwapper](https://modrinth.com/plugin/itemswapper)
+  Loss of functionality of easily swapping blocks and items.
+- [Scholar](https://modrinth.com/mod/scholar) was replaced by [Scribble](https://modrinth.com/mod/scribble)
+  Both mods allow for easily formatting the content inside of minecraft written books!
+    - *None of your existing books should be lost!* Their content remains the same the only thing that changes if they will all revert to looking like vanilla written books.
+    - If you want, you can remove Scribble and put Scholar back in.
+
+### Mods Replaced with similar alternatives but can cause some issues.
+- [Gravestones](https://modrinth.com/mod/pneumono_gravestones)
+  Replaced with [Universal Graves](https://modrinth.com/mod/universal-graves) which can be made to work on Bedrock through geyser, *just a hint as to what may be coming in the future!*
+    - The Gravestones mod had the ability to create custom/decorative gravestones, these will disappear from your world. You may want to remake them with vanilla blocks before updating.
+- [JourneyMap](https://modrinth.com/plugin/journeymap)
+  Replaced with [Diorama](https://modrinth.com/mod/diorama-map?g=26.3&l=fabric).
+    - You may want to export your waypoints so that they can be re-created. Diorama allows importing waypoints from Xaeros minimap, and there is a tool to convert JourneyMap waypoints into Xaeros waypoints if you would like a more automated process. [JMWaypointsToXaero](https://github.com/rfresh2/JMWaypointsToXaero). **Use at your own risk**.
+
+# Current Version 3.0.0+26.3
 All the mods, data packs and resource packs will be listed in the below categories explaining their purpose for being included.
 You can find information for [Previous Versions](https://github.com/birdwing/Minecraft-LessGrind-Plus/blob/main/PreviousVersions.md) at the github page.
-
-# Current Version 2.0.5+26.2
 ## Reduce _Needless_ Grind
 ### Gameplay Changes
 - [Wind Boost Enchantment](https://modrinth.com/datapack/wind_boost_enchant)
@@ -22,14 +54,14 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 - [Quick Right-Click](https://modrinth.com/mod/quick-right-click)  
   Place, use, break. Place, use... break. Place... use.. break. Tired of having to Place, use then break things out of your inventory? Well, now you can right click into the air with your crafting bench to use it! No placing necessary!
   <details><summary>More Blocks!</summary>This also words with:<br /><ul><li>Beds</li><li>Cartography Tables</li><li>Crafting Tables</li><li>Ender Chests</li><li>Grindstones</li><li>Shulker Boxes</li><li>Smithing Tables</li><li>Stonecutters</li></ul></details>
-- [Gravestones](https://modrinth.com/mod/pneumono_gravestones)  
-  Dying sucks, losing your items sucks worse and "keep inventory" is cheating. The solution, graves! Now when you fail to survive, a grave will spawn to keep your items safe for you to find them. You can also craft decorative ones for your pet graveyard.
+- [Universal Graves](https://modrinth.com/mod/universal-graves)  
+  Dying sucks, losing your items sucks worse and "keep inventory" is cheating. The solution, graves! Now when you fail to survive, a grave will spawn to keep your items safe for you to find them.
 - [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat)  
   Communicate with each other _right from inside minecraft_! Location based voice communication is now possible.  
   <details><summary>More Info & Keybinds</summary>Press the <kbd>V</kbd> to configure Voice chat. You can setup <i>push to talk</i> or <i>voice detection</i> and also configure the volumes for individual players.<br />Press the <kbd>X</kbd> key to Mute/Unmute.<br />Press the <kbd>G</kbd> to create and join groups. Groups allows you to communicate without needing to be in range of each other.</details>
-- [Zoomify](https://modrinth.com/mod/zoomify)  
+- [OK Zoomer](https://modrinth.com/mod/ok-zoomer)  
   Yep... lets you see things further away with the <kbd>C</kbd> key. Get it "c"...
-- [LambDynamicLights - Dynamic Lights](https://modrinth.com/mod/lambdynamiclights)  
+- [Server Dynamic Lights](https://modrinth.com/mod/server-dynamic-lights)  
   Do we really _always_ need to place down torches to see, and waste coal? Not with this mod! Just hold a torch or other _glowy items_ in your hand!
 - [Fortunate Ancient Debris](https://modrinth.com/datapack/fortunate-ancient-debris)  
   What's the point in a fortune pickaxe if it doesn't work when gathering netherite? Well... now it does.  
@@ -37,9 +69,8 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
     Ancient Debris now drops netherite scrap, how much it drops is affected by the fortune enchantment. You can still get the Ancient Debri's block with silk touch.  
     **For Balance:** Because fortune now works, it will take 5 netherite scrap to make one ingot of netherite instead of 4, and you do not get XP from mining Ancient Debris.
   </details>
-- [Trade Cycling](https://modrinth.com/mod/trade-cycling)  
-  Everyone rolls villagers to get the trades that they want. Placing, breaking and re-placing their workstations is a hassle. Now there is a button that does it for you!  
-  <details><summary>More Info</summary>When you trade with a villager <i>that nobody has traded with before</i> there is now a button that rolls their trades. This is so you don't have to keep placing and breaking workstation blocks. Once you trade with the villager, the button goes away.</details>
+- [Villager Trade Reroll](https://modrinth.com/plugin/easylibrariantrade)  
+  Everyone rolls villagers to get the trades that they want. Placing, breaking and re-placing their workstations is a hassle. Now just... tell them what you want. Place a sign on their workbench, write what you are looking for and right click... The villagers have learned to read! Now they will trade what you put on the sign!.. Plus whatever else they decie.
 - [Scaffolding Drops Nearby](https://modrinth.com/mod/scaffolding-drops-nearby)  
   Do you hate that when you break scaffolding you have to run around and pick it all up? Well now, when you break it all the blocks will drop right where you are! No more running around playing "find the scaffolding".
 - [Boat Item View](https://modrinth.com/mod/boat-item-view)  
@@ -81,7 +112,7 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   Nobody has time to stand around right clicking dirt with water bottles. Just fill a cauldron with water, and drop the dirt (in item form) into the cauldron. Now you have mud.
   - **Block/Item Washing**
   Have something that's dyed a color, and you need it back to what it was pre-dyed? Just throw it in the cauldron!
-- [Double Shulker Shell Drops](https://modrinth.com/datapack/double-shulker-shell-drops)
+- [Shulker Squared](https://modrinth.com/datapack/shulkersquared)  
   Shulkers have two shells... now they always drop both.
 - [Dragon Drops Elytra](https://modrinth.com/mod/dragon-drops-elytra)
   Just like it sounds.
@@ -94,8 +125,6 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 - [Silent Mobs/Minecarts](https://modrinth.com/datapack/silent-mobs)
   Captured Mobs too loud? Now if you use a nametag to name them "silent" they will stop making noise!
 ### Crafting and Smelting Changes
-- [Better Crafts: Dispenser](https://modrinth.com/datapack/better-crafts-dispenser)
-  Crafting Dispensers is annoying because of the bow, and .. dang I just made another stack of droppers. Well now! Put the dropper in the crafting grid with a bow, and you got a brand new dispenser!
 - [Dyes Reimagined](https://modrinth.com/datapack/dyes-reimagined)
   Why are different colored dye's so hard to get in minecraft? Well now mising colors works the same (or close enough) to the real world!
   Not only can you now make *Glow Ink Sacs* by combining Inc sacs with something glowy, you can now combine different dyes together, along with new sources of dye around the world!
@@ -124,7 +153,8 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
     </ul>
   </details>
 - [Vanilla Tweaks](https://vanillatweaks.net/)
-  - **Dropper to Dispenser**: Crafing Dispensers is annoying because of the box. Now you can place a dropper in the middle of the crafting grid, with the bow recipe around it, to create dispensers.
+  - **Craftable Blackstone**: Blackstone is pretty, but hard to get.. the nether is so hot... Well Basalt is farmable... charcoal is farmable. HEY if we put these together.. we get blackstone!
+  - **Dropper to Dispenser**: Crafting Dispensers is annoying because of the bow, and .. dang I just made another stack of droppers. Well now! Put the dropper in the crafting grid with a bow, and you got a brand new dispenser!
   - **Straight to Shapeless**: Craft items such as bread, paper and shulkerboxes in your 2x2 crafging grid.
   - **Unpackable Nether Wart**: Now Nether War Blocks can be "unpacked" back into Nether Wart.
 
@@ -132,8 +162,6 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 - [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)  
   Inventory management is a pain. This at least makes it a little more bearable. Using your scrollwheel while hovering over items, will now move them into and out of open inventories!
   <details><summary>More Info</summary><b>Better Right Mouse Button</b>: Now if you are holding a stack of items, while the right mouse button is held down, if you drag over a slot multiple times, an item will be put there multiple times. Helps with putting recipes in crafting benches.<br /><b>Better Left Mouse Button</b>: Now if you left click an item, and continue holding down left click while you drag your mouse across the inventory. Items of the same type will be picked up and added to the stack you picked up. If you hold down shift while dragging, items of the same type will be "shift clicked". Easily pickup and move items. If you hold down left mouse button without picking up and item, and hold down shift, every item you "drag over" will be "shift clicked".</details>
-- [ItemSwapper](https://modrinth.com/plugin/itemswapper)  
-  Doing a lot of building, with a lot of different blocks? Wish you could easily swap tools/weapons without having to open your inventory? Well now you can! Hold down the <kbd>R</kbd> key to open an interface that allow you to swith the block/tool/weapon in your hand from another in your inventory. With intuitive groups, stone blocks will show other stone like blocks in your inventory. Tools with show tools, etc.
 - [Bundles Beyond](https://modrinth.com/mod/bundles-beyond)  
   Bundles are very useful! However, only being able to see the first 12 items in them... that isn't. Now you can see **everything** in the bundle. You're welcome.
 - [Peek](https://modrinth.com/mod/peek)  
@@ -149,15 +177,13 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
   <details><summary>More Info</summary>This also works to replace tools/weapons when they break, potions when you throw them and food when you eat. Now you can keep just the important things in your hotbar.</details>
 
 ### Now.. Where is that again?
-- [JourneyMap](https://modrinth.com/plugin/journeymap)
-  See what the world looks like around you, see where you died, find your dog and locate players.  
-  <details><summary>More Info</summary>There will be a circular minimap in the upper left hand corner to help you navigate! You can turn this on or off by pressing the <kbd>Z</kbd> key on your keyboard. Pressing the <kbd>M</kbd> key on the keyboard opens up the world map, allowing you to pan around and zoom in and out.<br />By default the map will only show the location of death points, waypoints, players and mobs that are <i>tameable</i> like dogs... so you can remember where you sat them down.</details>
+- [Diorama](https://modrinth.com/mod/diorama-map)
+  See what the world looks like around you, see where you died, find your dog and locate players. **Even draw/sketch directly on your map!** Plan your builds from a beautiful overhead view!  
+  <details><summary>More Info</summary>There will be a circular minimap in the upper left hand corner to help you navigate! You can turn this on or off by pressing the <kbd>Z</kbd> key on your keyboard. Pressing the <kbd>M</kbd> key on the keyboard opens up the world map, allowing you to pan around and zoom in and out see the location of deaths, last used bed, waypoints, players and mobs.</details>
 - [Locator Heads](https://modrinth.com/mod/locator-heads)  
   The player locator bar is great... except that you can't tell whose dot belongs to who. Well... Now we put their heads on the bar! It's not morbid it's useful!
 
 ### New Useful Items
-- [Storage Sacks](https://modrinth.com/mod/storagesacks)
-  Vanilla-style bundle upgrades! Storage Sacks adds a collection of bundle upgrades that can hold more items, but are filtered to a specific resource type.
 - [Jake's Build Tools](https://modrinth.com/datapack/jakes-build-tools)  
   Useful tools for building and exploration!  
   <details><summary>More Info</summary>
@@ -174,14 +200,14 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
     <li>Hardhat - A snazzy hat that increases the player's reach by 2 and protects them from falling blocks and anvils!</li>
     <li>Void Bucket - A bucket that destroys any liquid put inside of it!</li>
     <li>Grass Starter - Can turn dirt into grass and vice versa!</li>
-    </ul><br /><a href="https://github.com/maybejake/Jakes-Build-Tools/wiki" target="_blank">Visit the Wiki</a> for more information.<br /><b>Note:</b>Hammer, and Mob Bag are disabled on multiplayer.
+    </ul><br /><a href="https://github.com/maybejake/Jakes-Build-Tools/wiki" target="_blank">Visit the Wiki</a> for more information.<br />
   </details>
 - [Tree Axes By Juix](https://modrinth.com/datapack/tree-axes-by-juix)  
   Hate cutting down trees? Well, craft an axe with _blocks_ instead of _ingots_ to get an axe powerful enough to cut down the entire tree at once!
 - [Hammers by Juix](https://modrinth.com/datapack/hammers-by-juix)  
   Digging tunnels, it's important but time consumming. Let these hammers help! Make a "pickaxe" with blocks instead of ingots, and now you can crush blocks in a 3x3 area. Who needs a tunnel bore, when you can be the tunnel bore!
 - [Trading Post](https://modrinth.com/mod/trading-post)  
-  We all enslav... I mean employ... villagers. Walking around to each one to train takes up valuable time. Now with the Trading Post you can trade with all nearby villagers from one spot!  
+  We all enslav... I mean employ... villagers. Walking around to each one to trade takes up valuable time. Now with the Trading Post you can trade with all nearby villagers from one spot!  
   <details><summary>More Info</summary>Villagers must be within 24 blocks <i>horizontally</i> and 16 blocks <i>vertically</i> in order for their trades to show up in the trading post. When you trade with them, the XP from the trade will appear at the trading post.</details>
 - [Teleporters](https://modrinth.com/datapack/teleporters-by-juix)  
   Ender pearl statis chambers are easy to build, however choosing which one to activate requires complicated redstone. Teleporters remove that grind.
@@ -193,15 +219,6 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 ## Adventure!
 - [True Ending - Ender Dragon Overhaul](https://modrinth.com/datapack/true-ending)  
   The Ender Dragon just got stronger! New attacks, more health and end crystals guarded by phantoms! Now this is a fight... wait.. is that **Boss Music**!
-- [Incendium Legacy](https://modrinth.com/datapack/incendium)  
-  The nether update enhanced! With new biomes, structures, items, and mobs including a new boss!  
-  <details><summary>More Info</summary>
-    <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Biomes" target="_blank">8 New Biomes</a><br />
-    <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Structures target="_blank">9 Themes Structures</a><br />
-    <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Custom_items" target="_blank">31 Custom Items</a><br />
-    <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Mobs" target="_blank">34 Custom Mobs, Including 1 Boss</a><br />
-    <a href="https://stardustlabs.miraheze.org/wiki/Incendium#Advancements" target="_blank">39 New Advancements to try and earn!</a>
-  </details>
 - [Dungeons And Taverns](https://modrinth.com/datapack/dungeons-and-taverns)  
   A mod that adds a bunch of vanilla like structures around the world to discover, as well as 17 new enchantments found in structures that can be located by trading with Librarian villagers found throughout the world!
   <details><summary>Additional Dungeons and Taverns Addon Mods</summary>
@@ -220,38 +237,42 @@ You can find information for [Previous Versions](https://github.com/birdwing/Min
 - [Structory](https://modrinth.com/datapack/structory)  
   A pack that adds structures through the world, some of which have a focus on storytelling!  
   Also includes is the addon [Structory Towers](https://modrinth.com/datapack/structory-towers).
-- [Luki's Grand Capitals](https://modrinth.com/datapack/lukis-grand-capitals)  
+- [Grand Capitals](https://modrinth.com/datapack/grand-capitals)  
   Makes default minecraft villages and related structures more appealing!
-- [Luki's Crazy Chambers](https://modrinth.com/datapack/lukis-crazy-chambers)  
+- [Crazy Chambers](https://modrinth.com/datapack/crazy-chambers)  
   Minecraft's trial chambers are amazing! This adds even more fun and trial to them! Watch out for the lava.
 - [AdoraBuild: Structures](https://modrinth.com/mod/adorabuild-structures)  
   Add's over 100 new biome specific structures to discover, and some new advancements!
-- [Hopo Better Underwater Ruins](https://modrinth.com/datapack/hopo-better-underwater-ruins)  
-  Makes exploring the oceon fun! New underwater ruins to discover including underwater cities and fossils! More chances for archeology.
-- [Hopo Better Mineshaft](https://modrinth.com/datapack/hopo-better-mineshaft)  
-  Who needs to strip mine when there are already mineshafts to explore! More than 50 different rooms across different variants of mineshafts to discover. With mobs to fight and loot to obtain.
 - [Hopo Better Ruined Portals](https://modrinth.com/datapack/hopo-better-ruined-portals)  
   Piglins didn't just build portals! Find other ruins and structures left behind by when they invaded the overworld in the past.
 - [DeCubed Dungeons (Formerly Dungeons+)](https://modrinth.com/datapack/decubed-dungeons)  
   Makes minecrafts default dungeons feel less boring! Also adds new dungeons to explore... and turn into farms.
-- [Moog's End Structures](https://modrinth.com/mod/mes-moogs-end-structures)  
-  More structures to discover while exploring the end! Some of them bring additional challenges to overcome.
+- [MVS - Moog's Voyager Structures](https://modrinth.com/mod/moogs-voyager-structures)
+  Ever feel like minecraft is empty? well not anymore! Explor 130+ vanilla style structures scattered throughout your world! Including dungeons and enemies to fight! This plus 6 additional addons means you will always have something to explore!
+  <details><summary>Additional Moog's Structures Addons</summary>
+    <ul>
+      <li><a href="https://modrinth.com/mod/mes-moogs-end-structures" target-"_blank">MES - Moog's End Structures</a></li>
+      <li><a href="https://modrinth.com/mod/mmr-moogs-mineshafts-reimagined" target-"_blank">MMR - Moog's Mineshafts Reimagined</a></li>
+      <li><a href="https://modrinth.com/mod/mmv-moogs-missing-villages" target-"_blank">MMV - Moog's Missing Villages</a></li>
+      <li><a href="https://modrinth.com/mod/mns-moogs-nether-structures" target-"_blank">MNS - Moog's Nether Structures</a></li>
+      <li><a href="https://modrinth.com/mod/mos-moogs-ocean-structures" target-"_blank">MOS - Moog's Ocean Structures</a></li>
+      <li><a href="https://modrinth.com/mod/mtr-moogs-temples-reimagined" target-"_blank">MTR - Moog's Temples Reimagined</a></li>
+    </ul>
+  </details>
 - [Trek](https://modrinth.com/datapack/trek)  
   Adds over 150 custom structures to discover and explore! From simple campires to floating water islands and mansions, you will always have something new to discover.
 - [Explorify](https://modrinth.com/datapack/explorify/gallery)  
   A small collection of vanilla like structures to discover all throughout your minecraft world.
 
 ## Because It's Pretty
-- [Scholar](https://modrinth.com/mod/scholar)  
-  Books are now easier to write in, and format! Text can now be **bold** or _italic_. Books themselves can be dyed different colors!
+- [Scribble](https://modrinth.com/mod/scribble)  
+  Books are now easier to write in, and format! Text can now be **bold** or _italic_ whatever you imagine!.. if there's a button for it.
 - [Armor Statues](https://modrinth.com/mod/armor-statues)  
   Armor stands are now posable, can have arms and even be made invisible! Now this is decorating.  
   <details><summary>More Info</summary>Shift right click an armor stand with an empty hand to open the interface. Now you can adjust the armorstand however you want! Pre-built poses also make it easy to quickly do things like, place an item on the ground or show off your cool sword that you got exploring the nether!</details>
 ### Terrain and Rendering Changes
 - [Geophilic](https://modrinth.com/datapack/geophilic)  
   Couldn't decide if this went here or under adventure. It's a mod that modifies the vanilla terrain in subtle ways to give it more character while staying true to minecrafts roots.
-- [Unnamed Desert](https://modrinth.com/datapack/unnamed-desert)  
-  Adds 8 structure types / 35 total variants to the desert and badlands biomes to enhance the feel of vanilla world generation. Again, could have also gone under adventure.
 - [Distant Horizons](https://modrinth.com/mod/distanthorizons)  
   Creates and stores LOD's which are lower detailed terrain chunks. This allows the minecraft world to be visible *much* farther away, without turning your PC into a space heater!
   <details><summary>More Info</summary>Terrain that is farther away will have lower detail than terrain close up. While you some things will be hard to make out, the general <i>feel</i> of the terrain is there making the world feel much bigger and allowing you to tell what biomes they are. This allows you to see way off in the distance without having to fully load all the minecraft chunks. Terrain is also cached on your computer so that you can see further than the server render distance.</details>
@@ -300,8 +321,6 @@ These packs are included so that tools, weapons and items added by mods or datap
     <li><a href="https://modrinth.com/datapack/teleporters-by-juix" target="_blank">Teleporters By Juix</a></li>
     <li><a href="https://modrinth.com/datapack/hammers-by-juix" target="_blank">Hammers by Juix</a></li>
   </ul></details>
-- [Sparkles: Stardust Labs Resourcepack](https://modrinth.com/resourcepack/sparkles)  
-  This is the resourcepack for the [Incendium](https://modrinth.com/datapack/incendium) mod.
 
 ## Make Minecraft go Vroom (Performance Mods)
 - [Sodium](https://modrinth.com/mod/sodium)  
@@ -336,12 +355,8 @@ Vanilla Tweaks: https://vanillatweaks.net/
 - [Collective](https://modrinth.com/mod/collective)
 - [JamLib](https://modrinth.com/mod/jamlib)
 - [Text Placeholder API](https://modrinth.com/mod/placeholder-api)
-- [Architectury API](https://modrinth.com/mod/architectury-api)
-- [CompatDatapacks](https://modrinth.com/mod/compatdatapacks)
 - [Balm](https://modrinth.com/mod/balm)
 - [Puzzles Lib](https://modrinth.com/mod/puzzles-lib)
-- [PneumonoCore](https://modrinth.com/mod/pneumono_core)
-- [YetAnotherConfigLib (Yacle)](https://modrinth.com/mod/yacl)
 - [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port)
 - [Fzzy Config](https://modrinth.com/mod/fzzy-config)
 - [Mod Menu](https://modrinth.com/mod/modmenu)  
@@ -353,5 +368,5 @@ Vanilla Tweaks: https://vanillatweaks.net/
   Automatically adds and activates datapacks in any new world created!
 - [Moog's Structure Lib](https://modrinth.com/mod/moogs-structure-lib)
 - [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin)
-- [Sparse Structures](https://modrinth.com/mod/sparsestructures)
-  Makes sure that all the structures generated in the world, because we have added so many of them, do not spawn too close to each other.
+- [Areed's CoreLib](https://modrinth.com/mod/areed-corelib)
+- [Polymer](https://modrinth.com/mod/polymer)
